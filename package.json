@@ -1,0 +1,9 @@
+{
+  "name": "menuflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tu carta, clara y lista para compartir.",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
