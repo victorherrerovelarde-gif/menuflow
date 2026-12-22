@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ejemplo de carta digital para restaurantes. Diseño claro, adaptado al móvil y listo para imprimir.">
+<meta name="theme-color" content="#183d32">
+<title>Casa Oliva — Carta de ejemplo | MenuFlow</title>
+<style>
+:root{--ink:#202a24;--muted:#6d766f;--green:#183d32;--paper:#fbfaf6;--line:#e7e4dc;--accent:#b47743}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Georgia,serif}
+.wrap{max-width:760px;margin:auto;padding:28px 20px 50px}
+.top{display:flex;justify-content:space-between;align-items:center;font:700 12px/1.3 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.brand{color:var(--green);font-weight:900;letter-spacing:-.04em;font-size:17px}
+.hero{text-align:center;padding:58px 12px 35px;border-bottom:1px solid var(--line)}
+.kicker{font:700 10px system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(42px,8vw,68px);line-height:.98;letter-spacing:-.055em;color:var(--green);margin:13px 0}
+.intro{color:var(--muted);font-style:italic;max-width:430px;margin:12px auto 0}
+.section{margin:32px 0}.section h2{font-size:25px;color:var(--green);font-weight:400;border-bottom:1px solid var(--line);padding-bottom:9px;margin:0 0 8px}
+.dish{display:grid;grid-template-columns:1fr auto;gap:12px;padding:13px 0;border-bottom:1px dotted #d9d4c9}
+.dish:last-child{border:0}.dish strong{font-size:17px;font-weight:400}.dish p{font-size:13px;color:var(--muted);margin:3px 0 0;font-style:italic}
+.price{font:700 14px system-ui,sans-serif;color:var(--green);white-space:nowrap;padding-top:3px}
+.note{text-align:center;color:var(--muted);font:12px/1.5 system-ui,sans-serif;border-top:1px solid var(--line);padding-top:20px;margin-top:35px}
+.pill{display:inline-block;border:1px solid #d8c8b7;border-radius:99px;padding:6px 12px;color:#80552f;font:700 10px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+@media print{body{background:white}.wrap{padding:10mm}.top .pill{display:none}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><span class="brand">menuflow.</span><span class="pill">Ejemplo ficticio</span></header>
+<section class="hero"><div class="kicker">Cocina de mercado · Madrid</div><h1>Casa Oliva</h1><p class="intro">Una mesa tranquila, producto de temporada y recetas para compartir.</p></section>
+<section class="section"><h2>Para empezar</h2>
+<div class="dish"><div><strong>Ensaladilla de la casa</strong><p>Ventresca, piparras y aceite de oliva virgen extra.</p></div><span class="price">9,50 €</span></div>
+<div class="dish"><div><strong>Croquetas cremosas</strong><p>Selección de la semana · 6 unidades.</p></div><span class="price">11,00 €</span></div>
+<div class="dish"><div><strong>Tomate de temporada</strong><p>Aliño de hierbas, sal en escamas y albahaca.</p></div><span class="price">10,50 €</span></div>
+</section>
+<section class="section"><h2>Platos principales</h2>
+<div class="dish"><div><strong>Arroz meloso de setas</strong><p>Arroz bomba, setas y parmesano.</p></div><span class="price">17,00 €</span></div>
+<div class="dish"><div><strong>Pollo asado a baja temperatura</strong><p>Patatas panaderas y jugo de romero.</p></div><span class="price">16,50 €</span></div>
+<div class="dish"><div><strong>Merluza del día</strong><p>Verduras salteadas y salsa ligera de limón.</p></div><span class="price">19,50 €</span></div>
+</section>
+<section class="section"><h2>Algo dulce</h2>
+<div class="dish"><div><strong>Tarta de queso</strong><p>Horneada lentamente, con fruta de temporada.</p></div><span class="price">6,50 €</span></div>
+<div class="dish"><div><strong>Flan de vainilla</strong><p>Caramelo hecho en casa.</p></div><span class="price">5,50 €</span></div>
+</section>
+<footer class="note">Ejemplo de diseño. Restaurante, platos y precios ficticios.<br>En una carta real, el establecimiento debe revisar precios, ingredientes y alérgenos antes de publicarla.<br><br>Diseñado con MenuFlow.</footer>
+</main></body></html>
